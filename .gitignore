@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.asv
+*.mat.bak
+slprj/
+.venv/
+venv/
+
+# figures are generated, but fig3.png and fig5.png are the published
+# comparisons the README points at, so those two are tracked
+*.png
+!python/fig3.png
+!python/fig5.png

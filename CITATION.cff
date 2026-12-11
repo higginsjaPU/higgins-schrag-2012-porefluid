@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper it accompanies."
+title: "1-D sediment-pore fluid reactive transport model of Mg, Ca and Sr and their isotopes at ODP Site 807A"
+abstract: "MATLAB model of Higgins & Schrag (2012) together with a validated Python translation: carbonate recrystallization in a compacting sediment column, solved together with pore-fluid and sediment Mg, Ca and Sr isotopes."
+type: software
+authors:
+  - family-names: Higgins
+    given-names: John A.
+    email: jahiggin@princeton.edu
+    affiliation: "Department of Geosciences, Princeton University"
+    orcid: "https://orcid.org/0000-0002-4893-4561"
+license: MIT
+repository-code: "https://github.com/higginsjaPU/higgins-schrag-2012-porefluid"
+keywords:
+  - pore fluid
+  - diagenesis
+  - recrystallization
+  - magnesium isotopes
+  - seawater chemistry
+  - reactive transport
+references:
+  - type: article
+    title: "Records of Neogene seawater chemistry and diagenesis in deep-sea carbonate sediments and pore fluids"
+    authors:
+      - family-names: Higgins
+        given-names: John A.
+      - family-names: Schrag
+        given-names: Daniel P.
+    journal: "Earth and Planetary Science Letters"
+    volume: "357-358"
+    year: 2012
+    doi: "10.1016/j.epsl.2012.08.030"
